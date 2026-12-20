@@ -1,0 +1,198 @@
+/* ==========================================================================
+   NEXUS WORKSPACE — Design System Tokens
+   Restrained neutral surfaces + controlled Indigo brand accent
+   Light theme default; Dark theme activated via [data-theme="dark"] on <html>
+   ========================================================================== */
+
+:root {
+  /* Fonts */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, monospace;
+
+  /* Type Scale */
+  --text-xs: 0.75rem;      /* 12px */
+  --text-sm: 0.8125rem;    /* 13px */
+  --text-base: 0.875rem;   /* 14px */
+  --text-md: 0.9375rem;    /* 15px */
+  --text-lg: 1.0625rem;    /* 17px */
+  --text-xl: 1.1875rem;    /* 19px */
+  --text-2xl: 1.375rem;    /* 22px */
+  --text-3xl: 1.75rem;     /* 28px */
+
+  /* Line Heights */
+  --leading-tight: 1.25;
+  --leading-snug: 1.375;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.6;
+
+  /* Font Weights (restrained: avoid heavy 700 except rare display emphasis) */
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  /* Spacing Scale (4px base grid) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  /* Border Radius */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 10px;
+  --radius-xl: 12px;
+  --radius-full: 9999px;
+
+  /* Layout Dimensions */
+  --sidebar-width: 244px;
+  --sidebar-collapsed: 64px;
+  --topbar-height: 54px;
+
+  /* Z-index layers */
+  --z-base: 1;
+  --z-sticky: 20;
+  --z-sidebar: 30;
+  --z-backdrop: 40;
+  --z-drawer: 50;
+  --z-modal: 60;
+  --z-toast: 70;
+
+  /* Transitions */
+  --transition-fast: 140ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  --transition-base: 200ms cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  /* Brand Palette (Controlled Indigo Accent) */
+  --brand-50: #f3f4ff;
+  --brand-100: #e7e9ff;
+  --brand-200: #cfd4ff;
+  --brand-500: #6366f1;
+  --brand-600: #4f46e5;
+  --brand-700: #4338ca;
+  --brand-800: #3730a3;
+
+  --accent-primary: #4f46e5;
+  --accent-hover: #4338ca;
+  --accent-soft: #f3f4ff;
+  --accent-border: #d5d9fa;
+  --accent-text: #3730a3;
+
+  /* Neutral Palette (Light — crisp Linear/Stripe grays) */
+  --bg-canvas: #fafafa;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f4f5f7;
+  --bg-muted: #eceef2;
+  --bg-sidebar: #f8f9fa;
+  --bg-hover: #f1f2f5;
+  --bg-active: #eceef2;
+  --bg-overlay: rgba(15, 23, 42, 0.34);
+
+  --border-subtle: #eef0f3;
+  --border-default: #e4e6eb;
+  --border-strong: #d1d5dc;
+
+  --text-primary: #111827;
+  --text-secondary: #4b5563;
+  --text-tertiary: #6b7280;
+  --text-muted: #8a94a6;
+  --text-inverse: #ffffff;
+
+  /* Semantic Palette (Light — muted, high-contrast, restrained) */
+  --success: #15803d;
+  --success-soft: #f2fbf5;
+  --success-border: #cdecd6;
+  --success-text: #166534;
+
+  --warning: #b45309;
+  --warning-soft: #fef9ee;
+  --warning-border: #f4dfa8;
+  --warning-text: #92400e;
+
+  --danger: #b91c1c;
+  --danger-soft: #fef4f4;
+  --danger-border: #f5cccc;
+  --danger-text: #991b1b;
+
+  --info: #0369a1;
+  --info-soft: #f2f8fc;
+  --info-border: #c5e1f2;
+  --info-text: #075985;
+
+  --purple: #5b46d9;
+  --purple-soft: #f5f3fe;
+  --purple-border: #ddd6fc;
+  --purple-text: #4c36b8;
+
+  /* Shadows (Light — minimal, crisp hairline-first elevation) */
+  --shadow-xs: 0 1px 2px rgba(17, 24, 39, 0.03);
+  --shadow-sm: 0 1px 3px rgba(17, 24, 39, 0.05);
+  --shadow-md: 0 4px 12px rgba(17, 24, 39, 0.06);
+  --shadow-lg: 0 12px 28px rgba(17, 24, 39, 0.11);
+  --shadow-focus: 0 0 0 2px rgba(79, 70, 229, 0.22);
+}
+
+/* ==========================================================================
+   Dark Theme Overrides (calm charcoal neutrals)
+   ========================================================================== */
+[data-theme='dark'] {
+  --accent-primary: #6366f1;
+  --accent-hover: #7c7ff5;
+  --accent-soft: rgba(99, 102, 241, 0.12);
+  --accent-border: rgba(129, 140, 248, 0.28);
+  --accent-text: #c7d2fe;
+
+  --bg-canvas: #0d0f12;
+  --bg-surface: #14171c;
+  --bg-subtle: #1a1e25;
+  --bg-muted: #222731;
+  --bg-sidebar: #101216;
+  --bg-hover: #1d2129;
+  --bg-active: #222731;
+  --bg-overlay: rgba(0, 0, 0, 0.62);
+
+  --border-subtle: #1e222a;
+  --border-default: #272c36;
+  --border-strong: #363d4b;
+
+  --text-primary: #f3f4f6;
+  --text-secondary: #a7b0be;
+  --text-tertiary: #818b9c;
+  --text-muted: #5e6778;
+  --text-inverse: #111827;
+
+  --success: #22c55e;
+  --success-soft: rgba(34, 197, 94, 0.09);
+  --success-border: rgba(34, 197, 94, 0.24);
+  --success-text: #86efac;
+
+  --warning: #f59e0b;
+  --warning-soft: rgba(245, 158, 11, 0.09);
+  --warning-border: rgba(245, 158, 11, 0.24);
+  --warning-text: #fcd34d;
+
+  --danger: #f87171;
+  --danger-soft: rgba(248, 113, 113, 0.09);
+  --danger-border: rgba(248, 113, 113, 0.26);
+  --danger-text: #fca5a5;
+
+  --info: #38bdf8;
+  --info-soft: rgba(56, 189, 248, 0.09);
+  --info-border: rgba(56, 189, 248, 0.24);
+  --info-text: #7dd3fc;
+
+  --purple: #a78bfa;
+  --purple-soft: rgba(167, 139, 250, 0.1);
+  --purple-border: rgba(167, 139, 250, 0.26);
+  --purple-text: #c4b5fd;
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.26);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.34);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 12px 28px rgba(0, 0, 0, 0.54);
+  --shadow-focus: 0 0 0 2px rgba(99, 102, 241, 0.36);
+}
